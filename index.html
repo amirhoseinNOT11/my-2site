@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./font/remixicon.css" />
+    <link rel="stylesheet" href="./font/remixicon.ttf" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+    <title>Food Delivery</title>
+  </head>
+  <body>
+    <!-- =================================header setion============================== -->
+    <header class="header">
+      <!-- ================nav================== -->
+      <nav class="nav">
+        <div class="nav__menu-container">
+          <img src="./img/lgo.png" alt="logo" class="nav--logo" />
+          <ul class="nav--menu">
+            <li><a href="#" class="active">HomePage</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Sale off</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="nav__login-container">
+          <a class="nav--sign">Sign in</a>
+          <a class="nav--logn">Logn in</a>
+        </div>
+        <input type="checkbox" id="input-menu" hidden />
+        <label for="input-menu">
+          <img src="./img/Burger.png" alt="menu" class="nav__hamburger" />
+          <i class="ri-close-line close-menu"></i>
+        </label>
+        <ul class="nav__menu__saidbar">
+          <li><a href="#" class="active">HomePage</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Sale off</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <!--===============header bottom=================== -->
+      <div class="header__bottom">
+        <section class="header__bottom__left">
+          <h1 class="header__bottom--title">Order your favourite food</h1>
+          <p class="header__bottom--about">
+            Hamburger has many flavors, have you tried Cheese Beef Hamburger?
+          </p>
+          <div class="header__bottom--order">
+            <div class="action--descktop">
+              <p class="header__bottom--total">
+                Total Order <span>:</span
+                ><span class="header__bottom--praice"> $5.39</span>
+              </p>
+            </div>
+            <div class="header__bottom--all-action action--descktop">
+              <div class="header__bottom--action">
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 5V19"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#7D7C7C"
+                    />
+                    <path
+                      d="M5 12H19"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#7D7C7C"
+                    />
+                  </svg>
+                </button>
+                <span>3</span>
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M5 12H19"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#7D7C7C"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <a>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.9963 12C5.344 12 4.86633 12.6144 5.02717 13.2466L6.42488 18.7398C6.76319 20.0693 7.96032 21 9.33225 21H14.6652C16.0383 21 17.2362 20.0678 17.5734 18.7367L18.9644 13.2456C19.1245 12.6137 18.6469 12 17.9951 12H5.9963ZM9 16C9 15.4477 9.44771 15 10 15C10.5523 15 11 15.4477 11 16V17C11 17.5523 10.5523 18 10 18C9.44771 18 9 17.5523 9 17V16ZM13 16C13 15.4477 13.4477 15 14 15C14.5523 15 15 15.4477 15 16V17C15 17.5523 14.5523 18 14 18C13.4477 18 13 17.5523 13 17V16Z"
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    fill="#323232"
+                  />
+                  <path
+                    d="M3 9C3 8.44772 3.44772 8 4 8H20C20.5523 8 21 8.44772 21 9V9C21 9.55228 20.5523 10 20 10H4C3.44772 10 3 9.55228 3 9V9Z"
+                    fill="#323232"
+                  />
+                  <path
+                    d="M10.7071 4.70711C11.0976 4.31658 11.0976 3.68342 10.7071 3.29289C10.3166 2.90237 9.68342 2.90237 9.29289 3.29289L8.29289 4.29289C7.90237 4.68342 7.90237 5.31658 8.29289 5.70711C8.68342 6.09763 9.31658 6.09763 9.70711 5.70711L10.7071 4.70711ZM13.2929 4.70711C12.9024 4.31658 12.9024 3.68342 13.2929 3.29289C13.6834 2.90237 14.3166 2.90237 14.7071 3.29289L15.7071 4.29289C16.0976 4.68342 16.0976 5.31658 15.7071 5.70711C15.3166 6.09763 14.6834 6.09763 14.2929 5.70711L13.2929 4.70711Z"
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    fill="#323232"
+                  />
+                </svg>
+                <p>Order now</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="header__bottom__right">
+          <img
+            src="./img/Group 15.png"
+            alt="humberger"
+            class="header__bottom__right--img"
+          />
+          <div class="header__bottom__right--delivery">
+            <div>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 13C3 8.02944 7.02944 4 12 4C16.9706 4 21 8.02944 21 13C21 17.9706 16.9706 22 12 22C7.02944 22 3 17.9706 3 13ZM13 9C13 8.44772 12.5523 8 12 8C11.4477 8 11 8.44772 11 9V13C11 13.2652 11.1054 13.5196 11.2929 13.7071L13.2929 15.7071C13.6834 16.0976 14.3166 16.0976 14.7071 15.7071C15.0976 15.3166 15.0976 14.6834 14.7071 14.2929L13 12.5858V9Z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  fill="#323232"
+                />
+                <path
+                  d="M4.60006 5.30006C4.15823 5.63143 3.53143 5.54189 3.20006 5.10006C2.86869 4.65823 2.95823 4.03143 3.40006 3.70006L5.40006 2.20006C5.84189 1.86869 6.46869 1.95823 6.80006 2.40006C7.13143 2.84189 7.04189 3.46869 6.60006 3.80006L4.60006 5.30006Z"
+                  fill="#323232"
+                />
+                <path
+                  d="M18.6001 2.20018C18.1582 1.86881 17.5314 1.95835 17.2001 2.40018C16.8687 2.842 16.9582 3.46881 17.4001 3.80018L19.4001 5.30018C19.8419 5.63155 20.4687 5.542 20.8001 5.10018C21.1314 4.65835 21.0419 4.03155 20.6001 3.70018L18.6001 2.20018Z"
+                  fill="#323232"
+                />
+              </svg>
+              <span>Delivery</span>
+            </div>
+            <span>30 mins</span>
+          </div>
+          <div class="action--mobile--container">
+            <div class="action--mobile">
+              <p class="header__bottom--total">
+                Total Order <span>:</span
+                ><span class="header__bottom--praice"> $5.39</span>
+              </p>
+            </div>
+            <div class="header__bottom--all-action action--mobile">
+              <div class="header__bottom--action">
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 5V19"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#7D7C7C"
+                    />
+                    <path
+                      d="M5 12H19"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#7D7C7C"
+                    />
+                  </svg>
+                </button>
+                <span>3</span>
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M5 12H19"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke="#7D7C7C"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <a>
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5.9963 12C5.344 12 4.86633 12.6144 5.02717 13.2466L6.42488 18.7398C6.76319 20.0693 7.96032 21 9.33225 21H14.6652C16.0383 21 17.2362 20.0678 17.5734 18.7367L18.9644 13.2456C19.1245 12.6137 18.6469 12 17.9951 12H5.9963ZM9 16C9 15.4477 9.44771 15 10 15C10.5523 15 11 15.4477 11 16V17C11 17.5523 10.5523 18 10 18C9.44771 18 9 17.5523 9 17V16ZM13 16C13 15.4477 13.4477 15 14 15C14.5523 15 15 15.4477 15 16V17C15 17.5523 14.5523 18 14 18C13.4477 18 13 17.5523 13 17V16Z"
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    fill="#323232"
+                  />
+                  <path
+                    d="M3 9C3 8.44772 3.44772 8 4 8H20C20.5523 8 21 8.44772 21 9V9C21 9.55228 20.5523 10 20 10H4C3.44772 10 3 9.55228 3 9V9Z"
+                    fill="#323232"
+                  />
+                  <path
+                    d="M10.7071 4.70711C11.0976 4.31658 11.0976 3.68342 10.7071 3.29289C10.3166 2.90237 9.68342 2.90237 9.29289 3.29289L8.29289 4.29289C7.90237 4.68342 7.90237 5.31658 8.29289 5.70711C8.68342 6.09763 9.31658 6.09763 9.70711 5.70711L10.7071 4.70711ZM13.2929 4.70711C12.9024 4.31658 12.9024 3.68342 13.2929 3.29289C13.6834 2.90237 14.3166 2.90237 14.7071 3.29289L15.7071 4.29289C16.0976 4.68342 16.0976 5.31658 15.7071 5.70711C15.3166 6.09763 14.6834 6.09763 14.2929 5.70711L13.2929 4.70711Z"
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    fill="#323232"
+                  />
+                </svg>
+                <p>Order now</p>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </header>
+    <!-- =================================main setion============================== -->
+    <main>
+      <div class="menu">
+        <h4 class="menu__title">MENU</h4>
+        <ul class="menu__list">
+          <li class="menu--opation">
+            <a href="#"><i class="ri-discount-percent-fill"></i>Best seller</a>
+          </li>
+          <li class="menu--opation">
+            <a href="#"><img src="./img/Burger.png" alt="" />Hamberger</a>
+          </li>
+          <li class="menu--opation">
+            <a href="#"><i class="ri-cup-fill"></i>Drink</a>
+          </li>
+          <li class="menu--opation">
+            <a href="#"><img src="./img/Ice Cream.png" alt="" />Dessert</a>
+          </li>
+          <li class="menu--opation">
+            <a href="#"><i class="ri-service-bell-fill"></i>Fried chicken</a>
+          </li>
+        </ul>
+      </div>
+      <!-- =================card section================= -->
+      <div class="prudoct-container">
+        <section class="prudoct-container__card">
+          <img
+            src="./img/2.png"
+            alt="hamburger"
+            class="prudoct-container--img"
+          />
+          <div class="prudoct-container__cardtitle">
+            <h4 class="prudoct-container--title">Cheese Beef Hamburger</h4>
+            <p class="prudoct-container--abuot">
+              fried chicken balls, french fries
+            </p>
+            <img
+              src="./img/Frame 35.png"
+              alt="score"
+              class="prudoct-container--star"
+            />
+          </div>
+          <div class="prudoct-container--cont--praice">
+            <p class="prudoct-container--praice">5.39$</p>
+            <button class="prudoct-container--del">
+              <i class="ri-shopping-basket-fill"></i>
+            </button>
+          </div>
+        </section>
+        <section class="prudoct-container__card">
+          <img
+            src="./img/2.png"
+            alt="hamburger"
+            class="prudoct-container--img"
+          />
+          <div class="prudoct-container__cardtitle">
+            <h4 class="prudoct-container--title">Combo funny</h4>
+            <p class="prudoct-container--abuot">
+              fried chicken balls, french fries
+            </p>
+            <img
+              src="./img/Frame 35.png"
+              alt="score"
+              class="prudoct-container--star"
+            />
+          </div>
+          <div class="prudoct-container--cont--praice">
+            <p class="prudoct-container--praice">10.3$</p>
+            <button class="prudoct-container--del">
+              <i class="ri-shopping-basket-fill"></i>
+            </button>
+          </div>
+          <img
+            src="./img/Badge Discount@2x.png"
+            alt="takhfif"
+            class="prudoct-container__takhfif"
+          />
+        </section>
+        <section class="prudoct-container__card">
+          <img
+            src="./img/2.png"
+            alt="hamburger"
+            class="prudoct-container--img"
+          />
+          <div class="prudoct-container__cardtitle">
+            <h4 class="prudoct-container--title">‌Chicken with Spicy Sauce</h4>
+            <p class="prudoct-container--abuot">
+              chili garlic sauce, black pepper sauce
+            </p>
+            <img
+              src="./img/Frame 35.png"
+              alt="score"
+              class="prudoct-container--star"
+            />
+          </div>
+          <div class="prudoct-container--cont--praice">
+            <p class="prudoct-container--praice">7.2$</p>
+            <button class="prudoct-container--del">
+              <i class="ri-shopping-basket-fill"></i>
+            </button>
+          </div>
+        </section>
+        <section class="prudoct-container__card">
+          <img
+            src="./img/2.png"
+            alt="hamburger"
+            class="prudoct-container--img"
+          />
+          <div class="prudoct-container__cardtitle">
+            <h4 class="prudoct-container--title">Salad mixed vinegar</h4>
+            <p class="prudoct-container--abuot">Salad, vinegar, tomato</p>
+            <img
+              src="./img/Frame 35.png"
+              alt="score"
+              class="prudoct-container--star"
+            />
+          </div>
+          <div class="prudoct-container--cont--praice">
+            <p class="prudoct-container--praice">5.4$</p>
+            <button class="prudoct-container--del">
+              <i class="ri-shopping-basket-fill"></i>
+            </button>
+          </div>
+          <img
+            src="./img/Badge Discount@2x.png"
+            alt="takhfif"
+            class="prudoct-container__takhfif"
+          />
+        </section>
+        <section class="prudoct-container__card">
+          <img
+            src="./img/2.png"
+            alt="hamburger"
+            class="prudoct-container--img"
+          />
+          <div class="prudoct-container__cardtitle">
+            <h4 class="prudoct-container--title">Chicken burger</h4>
+            <p class="prudoct-container--abuot">fried chicken</p>
+            <img
+              src="./img/Frame 35.png"
+              alt="score"
+              class="prudoct-container--star"
+            />
+          </div>
+          <div class="prudoct-container--cont--praice">
+            <p class="prudoct-container--praice">5.39$</p>
+            <button class="prudoct-container--del">
+              <i class="ri-shopping-basket-fill"></i>
+            </button>
+          </div>
+        </section>
+        <section class="prudoct-container__card">
+          <img
+            src="./img/2.png"
+            alt="hamburger"
+            class="prudoct-container--img"
+          />
+          <div class="prudoct-container__cardtitle">
+            <h4 class="prudoct-container--title">Lipton</h4>
+            <p class="prudoct-container--abuot">&nbsp;</p>
+            <img
+              src="./img/Frame 35.png"
+              alt="score"
+              class="prudoct-container--star"
+            />
+          </div>
+          <div class="prudoct-container--cont--praice">
+            <p class="prudoct-container--praice">2.8$</p>
+            <button class="prudoct-container--del">
+              <i class="ri-shopping-basket-fill"></i>
+            </button>
+          </div>
+          <img
+            src="./img/Badge Discount@2x.png"
+            alt="takhfif"
+            class="prudoct-container__takhfif"
+          />
+        </section>
+      </div>
+      <div class="prudoct__seeall">
+        <a href="#">See all</a>
+      </div>
+      <!-- ===========================================sale off======================== -->
+      <h4 class="menu__title sale-up-title">SALE OFF</h4>
+
+      <div class="sale-container">
+        <section class="sale">
+          <p class="sale__p--name">Fast food</p>
+          <div class="sale__text__container">
+            <h3 class="sale__title">Combo funny</h3>
+            <p class="sale__about">buy 1 funny combo get 1 coca cola</p>
+          </div>
+          <div class="sale__price__container">
+            <p class="sale--sale--price">10.3$</p>
+            <p class="sale--price">10.3$</p>
+          </div>
+          <div class="sale__order__button">
+            <a>
+              <i class="ri-shopping-basket-2-fill"></i>
+              <p>Order now</p>
+            </a>
+          </div>
+          <img src="./img/1.png" alt="" class="sale__img" />
+        </section>
+        <section class="sale">
+          <p class="sale__p--name">Fast food</p>
+          <div class="sale__text__container">
+            <h3 class="sale__title">Salad mixed vinegar</h3>
+          </div>
+          <div class="sale__price__container">
+            <p class="sale--sale--price">10.3$</p>
+            <p class="sale--price">3.4$</p>
+          </div>
+          <div class="sale__order__button">
+            <a>
+              <i class="ri-shopping-basket-2-fill"></i>
+              <p>Order now</p>
+            </a>
+          </div>
+          <img
+            src="./img/20220905-113313 2.png"
+            alt=""
+            class="sale__img sale__lastimg2"
+          />
+        </section>
+        <section class="sale">
+          <p class="sale__p--name sale--after">House</p>
+          <div class="sale__text__container">
+            <h3 class="sale__title">CHICKEN BUGGER</h3>
+            <p class="sale__about">fried chicken</p>
+          </div>
+          <div class="sale__price__container">
+            <p class="sale--sale--price">8.3$</p>
+            <p class="sale--price">6.3$</p>
+          </div>
+          <div class="sale__order__button">
+            <a>
+              <i class="ri-shopping-basket-2-fill"></i>
+              <p>Order now</p>
+            </a>
+          </div>
+          <img
+            src="./img/Frame 97.png"
+            alt=""
+            class="sale__img sale__lastimg"
+          />
+        </section>
+      </div>
+      <!-- =========================app section==================== -->
+
+      <div class="app-container">
+        <section class="app-container__left-img">
+          <img src="./img/Group 22.png" alt="img app" />
+        </section>
+        <section class="app-container__right-text">
+          <p class="app-container--about">Exclusive offers and more</p>
+          <h3 class="app-container--title">MCDONALD’S MOBILE APP</h3>
+          <p class="app-container--details">
+            As a global No. 1 fast food brand, McDonald's wishes to bring
+            customers not only delicious and hygienic food of international
+            standards but also the best service experience.
+          </p>
+          <div class="app-container--button-box">
+            <a href="#"
+              ><i class="ri-apple-fill"></i>
+              <div class="button--app--container">
+                <p class="button--app--about">Download on the</p>
+                <p class="button--app--name">App Store</p>
+              </div></a
+            >
+            <a href="#"
+              ><i class="ri-google-play-fill"></i>
+              <div class="button--app--container">
+                <p class="button--app--about">Download on the</p>
+                <p class="button--app--name">Google Play</p>
+              </div></a
+            >
+          </div>
+        </section>
+      </div>
+      <!-- ============================================serch on map==================================== -->
+      <div class="serch">
+        <div class="serch__title-box">
+          <h3 class="serch--title">FIND A FOODELI STORE NEAR YOU</h3>
+          <p class="serch--about">
+            see the convenience store address with you most
+          </p>
+        </div>
+        <div class="serch__box">
+          <input
+            type="text"
+            class="serch--input"
+            placeholder="Typing location"
+          />
+          <button class="serch--buttom">See on map</button>
+        </div>
+        <img
+          src="./img/burger_with_fried_chicken_2021_08_29_03_54_46_utc 1 (1).png"
+          alt="burger"
+          class="serch__1img"
+        />
+        <img
+          src="./img/20220905-113313 2.png"
+          alt="salad"
+          class="serch__2img"
+        />
+      </div>
+    </main>
+    <!-- =================================footer setion============================== -->
+    <footer class="footer">
+      <div class="footer__logo-container">
+        <div class="footer--logo-box">
+          <img src="./img/Group 11.png" alt="logo" />
+          <h5 class="footer--logo-title">Mc Donald’s</h5>
+        </div>
+        <div class="footer--link-box">
+          <a href="#"><i class="ri-twitter-x-fill"></i></a>
+          <a href="#"><i class="ri-facebook-fill"></i></a>
+          <a href="#"><i class="ri-instagram-fill"></i></a>
+        </div>
+      </div>
+      <div class="footer__inform-container">
+        <div class="footer--useful-container">
+          <h3 class="footer--list-title">USEFUL LINKS</h3>
+          <ul class="footer--useful-list">
+            <li class="footer--useful-opation"><a href="#">Homepage</a></li>
+            <li class="footer--useful-opation"><a href="#">Menu</a></li>
+            <li class="footer--useful-opation"><a href="#">Sale off</a></li>
+            <li class="footer--useful-opation"><a href="#">News</a></li>
+            <li class="footer--useful-opation"><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer--oppening-container">
+          <h3 class="footer--oppening-title">OPENING HOUR</h3>
+          <ul class="footer--oppening-list">
+            <li class="footer--oppening-opation">
+              <a href="#">Monday - Friday:9:00 - 23:00h</a>
+            </li>
+            <li class="footer--oppening-opation">
+              <a href="#">Saturday:09:00 - 16:00h</a>
+            </li>
+            <li class="footer--oppening-opation">
+              <a href="#">Sunday:12:00 - 18:00h</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
